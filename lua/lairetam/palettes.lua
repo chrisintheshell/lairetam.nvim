@@ -13,7 +13,7 @@ local M = {
 		orange = "#ffb74d",
 		ansi = {
 			-- dark_grey, red, green, yellow, blue, purple, cyan, fg
-			[0] = "#455A64",
+			[0] = "#37474F",
 			"#e57373",
 			"#81c784",
 			"#fff176",
@@ -22,7 +22,7 @@ local M = {
 			"#4dd0e1",
 			"#eceff1",
 			-- grey, pink, vibrant_green, sun, nord_blue, dark_purple, teal, fg
-			"#546E7a",
+			"#455A64",
 			"#f06292",
 			"#b9f6ca",
 			"#ffd54f",
